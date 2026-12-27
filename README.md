@@ -1,3 +1,5 @@
+# **Work in Progress (Experimental Branch):** This version of MOSAIC is exploring pre-trained AI models (such as NASA's BridgeRNA) to spot patterns in the raw study numbers across different species. This branch tests an existing model rather than building one from scratch to save time and computing power. Check the `main` branch for the stable version.
+
 # MOSAIC: Multi-Organism Spaceflight Analysis and Integrated Comparison
 This project is currently under construction.
 
